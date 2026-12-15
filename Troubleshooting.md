@@ -17,5 +17,3 @@ Workaround: Keep port 8080 by restarting WinNAT in an admin terminal: "net stop 
 Verification: "docker ps" shows "0.0.0.0:8888->80/tcp" for web; http://localhost:8888 shows the nginx welcome page.
 
 Notes: Docker printed a container ID because the container was created before the port bind failed, so "docker rm web" is needed before reusing the name. Only the host side (left number) needs to change; the container port stays 80.
-
-## 2, 
