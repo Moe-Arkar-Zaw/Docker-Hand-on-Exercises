@@ -1,0 +1,6 @@
+from flask import Flask 
+app = Flask(__name)
+
+@app.route('/')
+def index():
+    return "Hello from Flask in Docker\n"
